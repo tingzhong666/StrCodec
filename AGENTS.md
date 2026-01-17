@@ -1,4 +1,4 @@
 - 文档内容使用简体中文。
 - cmake路径在`C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe`
-- 文件写入内容时，双引号不用使用转义，直接希尔双引号即可。
+- 文件写入内容时，双引号不用使用转义，直接使用双引号即可。
 - 文档放在`docs`下
